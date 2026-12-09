@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff1f5;
+    color: #756477;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 30px;
+    color: #b47d9e;
+}
+
+.calculadora {
+    width: 320px;
+    padding: 20px;
+    background: #f9dce8;
+    border: 2px solid #f3c6d9;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(180, 125, 158, 0.15);
+}
+
+#pantalla {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #f0c5d7;
+    border-radius: 15px;
+    background: #fff9fc;
+    color: #856c85;
+    text-align: right;
+    font-size: 32px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    background: #fff5f8;
+    color: #997b9a;
+    font-size: 21px;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 3px 5px rgba(180, 125, 158, 0.10);
+}
+
+button:hover {
+    background: #fce8f0;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+/* Operaciones */
+button:nth-child(4n) {
+    background: #d9d2f5;
+    color: #7566a6;
+}
+
+/* Botón de igual */
+button:last-child {
+    background: #c8eadb;
+    color: #548c75;
+}
+
+button:nth-child(4n):hover {
+    background: #c8bff0;
+}
+
+button:last-child:hover {
+    background: #b2dfc9;
+}
+
+@media (max-width: 400px) {
+    .calculadora {
+        width: 90%;
+    }
+}
